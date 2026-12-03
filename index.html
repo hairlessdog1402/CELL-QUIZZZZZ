@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+// TODO: adi’s better than me at coding i give up way too hard bro hes too good
+const list_of_stuff = [
+  ["1. Explain the cell theory in your own words.", ["made of cell", "basic unit", "existing", "building block"], "Living things have cells; cells come from existing cells."],
+  ["2. What are genes? What is genetic information?", ["dna", "trait", "instruction", "code"], "DNA segments carrying coded instructions for traits and cell functions."],
+  ["3. What parts of the microscope are responsible for magnification? What parts are used to focus the image?", ["ocular", "eyepiece", "objective", "coarse", "fine", "knob"], "Magnification: ocular and objective lenses. Focus: coarse and fine knobs."],
+  ["4. What is the difference between a wet mount and a dry mount? Give one example of each.", ["dry", "no liquid", "wet", "water", "liquid"], "Dry has no liquid (hair); wet uses water (pond water)."],
+  ["5. Which objective lens should you use to begin observing a specimen under a microscope?", ["low", "lowest", "smallest", "4x"], "Always start with the lowest-power objective lens."],
+  ["6. List the characteristics of living things, using examples to illustrate each one.", ["cell", "energy", "grow", "respond", "reproduc", "waste"], "Cells, energy, growth, response, reproduction, and waste (e.g., breathing)."],
+  ["7. Write a definition in your own words for each of the following terms: (a) cell (b) organelle (c) compound microscope (d) electron microscope (e) magnification", ["unit", "structure", "part", "light", "electron", "bigger", "larger"], "Life unit; cell organ; light lenses; electron beam; zooming larger."],
+  ["8. Where in a cell would you find chromosomes?", ["nucleus", "nuclei"], "Inside the cell nucleus."],
+  ["9. What are the features of a good-quality biological diagram?", ["pencil", "unlined", "dot", "stippl", "title", "straight", "label"], "Pencil, unlined paper, dots not shading, title, straight horizontal labels."],
+  ["10. What are the two main types of electron microscopes?", ["transmission", "tem", "scanning", "sem"], "Transmission Electron Microscope (TEM) and Scanning Electron Microscope (SEM)."],
+  ["11. (a) Explain how a compound microscope works. (b) List two characteristics of the compound microscope that make it the most widely used microscope.", ["light", "lens", "cheap", "inexpensive", "easy", "live", "living"], "Light passes through specimen and lenses; inexpensive, views live cells."],
+  ["12. Describe the main structural differences between plant and animal cells. Explain why these differences are important for each type of cell.", ["wall", "support", "chloroplast", "sun", "food", "vacuole"], "Plants have cell walls for support and chloroplasts for food."],
+  ["13. Explain the importance of genetic information to an organism. What do you think might happen if a cell was missing genetic information?", ["direct", "control", "instruct", "die", "death", "stop"], "Directs cell activities and growth; without it, cells quickly die."],
+  ["14. Cilia are used in some parts of the human body to remove particles of dust and debris. Where in the human body might you find cells with cilia? Explain your answer.", ["respiratory", "throat", "trachea", "windpipe", "lung", "sweep", "dust"], "In the respiratory tract; cilia sweep dust out of airways."],
+  ["15. Why are cells considered to be the basic units of life?", ["smallest", "single", "alive", "life", "function"], "Smallest structure capable of performing all life functions alone."],
+  ["16. Why was the invention of the electron microscope significant to our understanding of cellular functions?", ["magnif", "zoom", "tiny", "organelle", "inside", "invisible"], "High magnification revealed tiny internal organelles invisible under light microscopes."],
+  ["17. Why is it not possible to see some organelles with a compound microscope?", ["small", "tiny", "wavelength", "light", "transparent"], "They are smaller than light wavelengths and mostly transparent."],
+  ["18. The mitochondrion is called the powerhouse of the cell. How would your life be limited if you only had half the mitochondria that you would normally have?", ["energy", "tired", "fatigue", "weak", "exhaust"], "Half the energy means constant fatigue, weakness, and limited activity."],
+  ["19. Describe the use of stains in electron microscopy. Using the Internet, research how this application of stains is useful in diagnosing disease. Write a brief report summarizing your research.", ["metal", "contrast", "disease", "cancer", "virus", "abnormal"], "Heavy metal stains create contrast to spot viruses and cancer."]
+];
+
+function checkStuff() {
+  for (let idx = 0; idx < list_of_stuff.length; idx++) {
+    let userInput = prompt(list_of_stuff[idx][0]);
+    if (userInput === null) break;
+    
+    // why does this even work lol
+    let matched = false;
+    let keywords = list_of_stuff[idx][1];
+    for(let i=0; i<keywords.length; i++) {
+      if(userInput.toLowerCase().includes(keywords[i])) {
+        matched = true;
+        break;
+      }
+    }
+    
+    if (matched) {
+      alert("right! answer: " + list_of_stuff[idx][2]);
+    } else {
+      alert("wrong! answer: " + list_of_stuff[idx][2]);
+    }
+  }
+}
+
+setTimeout(() => {
+  checkStuff();
+}, 200);
+</script>
+</body>
+</html>
+
